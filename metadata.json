@@ -1,0 +1,6 @@
+{
+  "name": "Time Stamp",
+  "description": "แอปพลิเคชัน Time Stamp สำหรับบันทึกเวลาทำงานและเข้าใช้ระบบ Web Portal พร้อมระบบแจ้งเตือน (Push Notifications) และการรองรับการทำงานแบบออฟไลน์ (Offline Mode)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
